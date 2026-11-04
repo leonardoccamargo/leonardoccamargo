@@ -1,13 +1,11 @@
-# Olá! 👋 Eu sou o Leonardo Camargo
+# Leonardo Camargo | Desenvolvedor Full Stack Júnior
 
-Desenvolvedor Full Stack Júnior e bacharel em **Engenharia de Produção**, baseado em **Campinas, SP**. Estou em transição para a tecnologia, com pós-graduação em **Desenvolvimento Full Stack pela PUC-RJ (2026)**, e busco minha primeira oportunidade como **Desenvolvedor Júnior**.
-
-Antes da programação, passei 2 anos no setor automotivo (MAHLE e Forvia/Faurecia), trabalhando com análise de dados, KPIs e automação de processos. Unifiquei planilhas de indicadores com Excel e Power Query e reduzi em até 90% o tempo de processamento de rotinas operacionais. Levo essa mentalidade de automação e de dados para o desenvolvimento de software.
+Bacharel em **Engenharia de Produção**, de **Campinas, SP**. Em transição para a tecnologia, com pós-graduação em **Desenvolvimento Full Stack pela PUC-RJ (2026)**.
 
 ## 🌱 Estudando
-- **Front-end:** interfaces com React, rotas, estado e consumo de APIs
-- **Back-end:** APIs REST, bancos de dados e boas práticas de arquitetura
-- **Ciência de dados e Inteligência Artificial:** análise de dados e automações escaláveis, a partir da minha experiência com indicadores
+- **Front-end:** React, rotas e consumo de APIs
+- **Back-end:** APIs REST e bancos de dados
+- **Ciência de dados e IA:** análise de dados e automação
 
 ## 🛠️ Tecnologias
 
@@ -37,29 +35,19 @@ Antes da programação, passei 2 anos no setor automotivo (MAHLE e Forvia/Faurec
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel_Power_Query-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
-Também trabalho com metodologias ágeis (**SCRUM**) e tenho **inglês fluente**.
+Também trabalho com **SCRUM** e tenho **inglês fluente**.
 
 ## 🚀 Projeto em destaque: Grimmorium
 
-Aplicação web que venho desenvolvendo desde **janeiro de 2026** para gerenciar **fichas de personagem, magias e sessões de jogo de D&D 5e**, com interface bilíngue (português e inglês). Foi pensada para o jogador acompanhar a sessão em tempo real, sem planilhas ou papel.
-
-**O que ela faz**
-- Criação, edição e listagem de personagens
-- Modo "Jogar": controle de pontos de vida, espaços de magia e descansos curtos e longos, com histórico das últimas alterações
-- Grimório de magias, que consulta uma API pública de D&D 5e e a API própria do projeto
-- Inventário, loja e registro de recompensas
-
-**Como foi construído**
+Aplicação web, em desenvolvimento desde janeiro de 2026, para gerenciar **fichas, magias e sessões de D&D 5e**, em português e inglês.
 
 | Parte | Repositório | Tecnologias |
 |---|---|---|
-| Interface (SPA) | [grimmorium-react](https://github.com/leonardoccamargo/grimmorium-react) | React 19, React Router, Vite, Docker, Nginx |
-| API e banco de dados | [grimmorium-react-backend](https://github.com/leonardoccamargo/grimmorium-react-backend) | Python, Flask, SQLAlchemy, SQLite, Pydantic, documentação Swagger/OpenAPI |
-
-Os dois repositórios sobem juntos com um único comando (`docker compose up --build`), e o banco SQLite usa volume persistente para manter os dados entre reinicializações.
+| Interface | [grimmorium-react](https://github.com/leonardoccamargo/grimmorium-react) | React 19, Vite, Docker |
+| API | [grimmorium-react-backend](https://github.com/leonardoccamargo/grimmorium-react-backend) | Python, Flask, SQLite, Swagger |
 
 ## 📫 Vamos conversar?
 
-Estou aberto a oportunidades como Desenvolvedor Júnior (front-end, back-end ou full stack). Será um prazer trocar ideias!
+Aberto a oportunidades como Desenvolvedor Júnior.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardocastillocamargo/)
