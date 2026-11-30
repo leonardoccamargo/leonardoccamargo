@@ -1,15 +1,17 @@
-# Leonardo Camargo | Desenvolvedor Full Stack Júnior
+🇺🇸 **English** | [🇧🇷 Português](./README.pt-BR.md)
 
-Bacharel em **Engenharia de Produção**, de **Campinas, SP**. Em transição para a tecnologia, com pós-graduação em **Desenvolvimento Full Stack pela PUC-RJ (2026)**.
+# Leonardo Camargo | Junior Full-Stack Developer
 
-## 🌱 Estudando
-- **Front-end:** React, rotas e consumo de APIs
-- **Back-end:** APIs REST e bancos de dados
-- **Ciência de dados e IA:** análise de dados e automação
+Bachelor's degree in **Production Engineering**, based in **Campinas, SP, Brazil**. Transitioning into software development, with a postgraduate specialization in **Full-Stack Development from PUC-Rio (2026)**.
 
-## 🛠️ Tecnologias
+## 🌱 Currently Exploring
+- **Full-Stack & Front-End:** React, routing, and API integration
+- **Back-End & Data:** REST APIs, relational databases, and data automation
+- **Security & Reliability:** application security fundamentals and practical automation
 
-**Front-end**
+## 🛠️ Tech Stack
+
+**Front-End**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -19,7 +21,7 @@ Bacharel em **Engenharia de Produção**, de **Campinas, SP**. Em transição pa
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-**Back-end e dados**
+**Back-End & Databases**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -28,26 +30,26 @@ Bacharel em **Engenharia de Produção**, de **Campinas, SP**. Em transição pa
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Ferramentas**
+**Tools & Workflow**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel_Power_Query-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
-Também trabalho com **SCRUM** e tenho **inglês fluente**.
+Experienced with **Scrum** and **fluent in English**.
 
-## 🚀 Projeto em destaque: Grimmorium
+## 🚀 Featured Project: Grimmorium
 
-Aplicação web, em desenvolvimento desde janeiro de 2026, para gerenciar **fichas, magias e sessões de D&D 5e**, em português e inglês.
+Web application, in development since January 2026, to manage **D&D 5e character sheets, spells, and sessions** in English and Portuguese.
 
-| Parte | Repositório | Tecnologias |
+| Part | Repository | Tech Stack |
 |---|---|---|
-| Interface | [grimmorium-react](https://github.com/leonardoccamargo/grimmorium-react) | React 19, Vite, Docker |
-| API | [grimmorium-react-backend](https://github.com/leonardoccamargo/grimmorium-react-backend) | Python, Flask, SQLite, Swagger |
+| Front-End | [grimmorium-react](https://github.com/leonardoccamargo/grimmorium-react) | React 19, Vite, Docker |
+| Back-End API | [grimmorium-react-backend](https://github.com/leonardoccamargo/grimmorium-react-backend) | Python, Flask, SQLite, Swagger |
 
-## 📫 Vamos conversar?
+## 📫 Let's Connect
 
-Aberto a oportunidades como Desenvolvedor Júnior.
+Open to Junior Full-Stack and Software Developer opportunities.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardocastillocamargo/)
